@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #101828;
+  --color-secondary: #5c30fd;
+  --color-accent: #69697c;
+  --font-display: "Rubik", sans-serif;
+  
+}
+
+@layer components {
+  .btn {
+    @apply bg-secondary w-3xs rounded-4xl h-12 font-semibold text-white justify-center cursor-pointer hover:bg-primary transition-all duration-500 ease-in-out;
+  }
+  .btn2 {
+    @apply bg-secondary w-3xs rounded-2xl p-5 font-semibold text-white justify-center cursor-pointer hover:bg-primary transition-all duration-500 ease-in-out;
+  }
+}
+
+* {
+  font-family: var(--font-display);
+}
+
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+@keyframes easeInUp {
+  0% {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+
+.animate-ease-in-up {
+  animation: easeInUp 1s ease-out forwards;
+}
+

@@ -1,0 +1,205 @@
+NEXT PROJECT DIRECTORY STRUCTURE
+================================
+
+ROOT DIRECTORY
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.ts
+├── tsconfig.json
+├── tsconfig.node.json
+├── tsconfig.app.json
+├── eslint.config.js
+├── .gitignore
+├── README.md
+├── node_modules/
+├── public/
+└── src/
+
+SRC DIRECTORY
+├── main.tsx
+├── App.tsx
+├── App.css
+├── index.css
+├── vite-env.d.ts
+├── assets/
+├── Constants/
+├── Components/
+└── Pages/
+
+CONSTANTS DIRECTORY
+├── FooterData.ts
+├── Navlinks.ts
+├── index.ts
+├── BlogPosts.ts
+├── CaseStudyData.ts
+└── images.ts
+
+PAGES DIRECTORY
+└── Home.tsx
+
+COMPONENTS DIRECTORY
+├── ScrollToHash.tsx
+├── ScrollToTop/
+├── Navbar/
+├── Footer/
+├── Hero/
+├── About/
+├── Services/
+├── Blog/
+├── BlogDetail/
+├── Pricing/
+├── Testimonials/
+├── CaseStudy/
+├── PopularServices/
+└── PageNotFound/
+
+NAVBAR DIRECTORY
+├── Navbar.tsx
+├── ResponsiveNavbar.tsx
+├── HamburgerMenu.tsx
+├── ResponsiveHamburgerMenu.tsx
+├── MenuLists.ts
+├── components/
+├── hover/
+└── data/
+
+NAVBAR/COMPONENTS DIRECTORY
+├── HamburgerMenu.tsx
+├── HamburgerSocialIcons.tsx
+├── HamburgerNavLinks.tsx
+├── ResponsiveHamburgerMenu.tsx
+├── ResponsiveNavbar.tsx
+├── HamburgerContactInfo.tsx
+└── HamburgerMenuHeader.tsx
+
+NAVBAR/HOVER DIRECTORY
+├── HoverBlog.tsx
+├── HoverServices.tsx
+├── HoverPages.tsx
+├── HoverHome.tsx
+└── index.ts
+
+NAVBAR/DATA DIRECTORY
+├── navigation.ts
+└── MenuLists.ts
+
+FOOTER DIRECTORY
+├── Footer.tsx
+├── FooterNews.tsx
+├── FooterBottom.tsx
+└── FooterCTA.tsx
+
+HERO DIRECTORY
+├── Hero.tsx
+├── LeftContent.tsx
+├── CardSection.tsx
+├── HoveringAnim.tsx
+└── cardsData.ts
+
+ABOUT DIRECTORY
+└── About.tsx
+
+SERVICES DIRECTORY
+[Files to be discovered]
+
+BLOG DIRECTORY
+[Files to be discovered]
+
+BLOGDETAIL DIRECTORY
+[Files to be discovered]
+
+PRICING DIRECTORY
+[Files to be discovered]
+
+TESTIMONIALS DIRECTORY
+[Files to be discovered]
+
+CASESTUDY DIRECTORY
+[Files to be discovered]
+
+POPULARSERVICES DIRECTORY
+[Files to be discovered]
+
+PAGENOTFOUND DIRECTORY
+[Files to be discovered]
+
+SCROLLTOTOP DIRECTORY
+[Files to be discovered]
+
+ASSETS DIRECTORY
+[Files to be discovered]
+
+PUBLIC DIRECTORY
+[Files to be discovered]
+
+FILE TYPES SUMMARY:
+==================
+TypeScript Files (.ts):
+- Configuration files (tsconfig, vite.config)
+- Data files (FooterData, Navlinks, BlogPosts, etc.)
+- Menu data files (MenuLists, navigation)
+
+TypeScript React Files (.tsx):
+- Main application files (App.tsx, main.tsx)
+- Page components (Home.tsx)
+- All component files in Components directory
+- Navigation components
+- Footer components
+- Hero components
+- About components
+
+CSS Files:
+- App.css
+- index.css
+
+Configuration Files:
+- package.json
+- tsconfig files
+- eslint.config.js
+- vite.config.ts
+
+Other Files:
+- index.html
+- README.md
+- .gitignore
+
+COMPONENT CATEGORIES:
+====================
+1. Layout Components:
+   - Navbar (with responsive variants)
+   - Footer (with sub-components)
+   - ScrollToTop
+   - ScrollToHash
+
+2. Page Components:
+   - Hero
+   - About
+   - Services
+   - Blog
+   - BlogDetail
+   - Pricing
+   - Testimonials
+   - CaseStudy
+   - PopularServices
+   - PageNotFound
+
+3. Navigation Components:
+   - HamburgerMenu variants
+   - Responsive navigation
+   - Hover menus
+   - Social icons
+
+4. Data/Constants:
+   - Footer data
+   - Navigation links
+   - Blog posts
+   - Case study data
+   - Images
+   - Menu lists
+
+This structure follows a modular React/TypeScript architecture with:
+- Separated concerns (components, pages, constants)
+- Responsive design components
+- Reusable data structures
+- Modern build tools (Vite, TypeScript) 
