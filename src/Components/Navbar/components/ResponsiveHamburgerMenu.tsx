@@ -8,7 +8,7 @@ import { IoIosCloseCircle } from "react-icons/io";
 import HamburgerNavLinks from "./HamburgerNavLinks";
 import HamburgerContactInfo from "./HamburgerContactInfo";
 import HamburgerSocialIcons from "./HamburgerSocialIcons";
-import { Link, useLocation, useNavigate } from "react-router-dom";
+import {  useLocation, useNavigate } from "react-router-dom";
 
 const ResponsiveHamburgerMenu = () => {
   const [isOpen, setIsOpen] = useState(false);

@@ -1,8 +1,8 @@
-import Slider from "react-slick"; 
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
 import { head2 } from "../../constants/images";
 import { FaDropbox } from "react-icons/fa";
+import Slider from "react-slick";
 
 const Carousel = () => {
   const settings = {

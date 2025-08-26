@@ -16,7 +16,7 @@ const ScrollToTop = () => {
   return (
     <button
       onClick={() => window.scrollTo({ top: 0, behavior: "smooth"})}
-      className="fixed bottom-10 right-10 z-50 bg-secondary text-white rounded-full p-2 shadow-lg hover:bg-white hover:text-secondary transition-all delay-75 cursor-pointer animate-pulse md:p-5"
+      className="fixed md:bottom-10 md:right-10 bottom-4 right-3 z-50 bg-secondary text-white rounded-full p-2 shadow-lg hover:bg-white hover:text-secondary transition-all delay-75 cursor-pointer animate-pulse md:p-5"
     >
       <FaArrowUp className="text-2xl md:text-3xl"/>
     </button>

@@ -81,7 +81,7 @@ const ResponsiveHamburgerMenu = () => {
       </button>
 
       <div
-        className={`menu fixed right-0 top-16 sm:top-20 bg-white w-[85%] sm:w-[34%] max-h-[calc(100vh-4rem)] sm:max-h-full overflow-y-auto flex flex-col gap-4 sm:gap-8 justify-between px-4 sm:px-6 pt-4 sm:pt-6 pb-20 sm:pb-28 transition-transform duration-500 ease-in-out transform z-50 ${
+        className={`menu fixed right-0 top-16 sm:top-20 bg-white w-[85%] sm:w-[34%] max-h-[calc(100vh-4rem)] sm:max-h-full overflow-y-hidden flex flex-col gap-4 sm:gap-8 justify-between px-4 sm:px-6 pt-4 sm:pt-6 pb-20 sm:pb-28 transition-transform duration-500 ease-in-out transform z-50 ${
           isOpen ? "translate-x-0" : "translate-x-full opacity-0"
         }`}
       >
